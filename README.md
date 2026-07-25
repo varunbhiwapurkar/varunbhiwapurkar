@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0D1117,100:001a00&height=230&section=header&text=root@varun:~$&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=Cyber%20Security%20Analyst%20%7C%20Cloud%20and%20Network%20Security%7C%20AWS%20%2F%20Azure&descAlignY=55&descSize=17&descColor=00FF41" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=%24+whoami+..;VARUN_DILIP_BHIWAPURKAR;Securing+Cloud+Infrastructure+%7C+AWS+%2B+Azure;Firewall+%26+NSG+Hardening+%7C+IAM+%2B+Zero+Trust;Threat+Detection+%7C+SIEM+%2B+Log+Analytics;SCAN+COMPLETE+%E2%9C%93;PERMISSION+GRANTED+%F0%9F%94%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=%24+whoami+...;VARUN_DILIP_BHIWAPURKAR;Securing+Cloud+Infrastructure+%7C+AWS+%2B+Azure;Firewall+%26+NSG+Hardening+%7C+IAM+%2B+Zero+Trust;Threat+Detection+%7C+SIEM+%2B+Log+Analytics;SCAN+COMPLETE+%E2%9C%93" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -105,23 +105,6 @@
 
 <br/>
 
-## `> git log --oneline --graph --projects`
-
-<div align="center">
-
-<a href="https://github.com/varunbhiwapurkar">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=varunbhiwapurkar&repo=ota-secure-update-stride&theme=matrix&hide_border=true&icon_color=00FF41&title_color=00FF41&bg_color=0D1117" />
-</a>
-<a href="https://github.com/varunbhiwapurkar">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=varunbhiwapurkar&repo=cloud-posture-remediation-scripts&theme=matrix&hide_border=true&icon_color=00FF41&title_color=00FF41&bg_color=0D1117" />
-</a>
-
-<sub>⚡ swap these repo names for your actual pinned repos (Profile → Customize your pins)</sub>
-
-</div>
-
-<br/>
-
 ## `> netstat -a | grep connect`
 
 <div align="center">
@@ -130,7 +113,7 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-000000?style=for-the-badge&logo=Gmail&logoColor=00FF41)](mailto:varundilipbhiwapurkar@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=Github&logoColor=00FF41)](https://github.com/varunbhiwapurkar)
 
-<sub>`connection closed — 0 packets lost`</sub>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a00,50:0D1117,100:000000&height=100&section=footer" width="100%"/>
 
